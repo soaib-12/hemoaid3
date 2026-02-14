@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-class Dashboard extends StatelessWidget {
-  const Dashboard({super.key});
+class Registration extends StatelessWidget {
+  const Registration ({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -163,7 +163,7 @@ class Dashboard extends StatelessWidget {
                       fixedSize: WidgetStatePropertyAll(Size(100,20))
                   ),
 
-                  child: Text("Sign Up", style: TextStyle(color: Colors.white),)),
+                  child: Text("Confirm", style: TextStyle(color: Colors.white),)),
             )
           ],
         ),
